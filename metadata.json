@@ -1,0 +1,6 @@
+{
+  "name": "SINBOUND: Ancient Blood",
+  "description": "Visual Novel Script & Game Design Document for the dark fantasy Heian prequel of SINBOUND, featuring an interactive VN player, mechanics bible, full chronological campaign breakdown, and branching scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

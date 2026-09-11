@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-cinzel: 'Cinzel', serif;
+    --font-jp: 'Noto Serif JP', serif;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-jp {
+  font-family: 'Noto Serif JP', serif;
+}
+
+/* Custom scrollbar for dark fantasy feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7f1d1d;
+}
+
+/* Vignette and atmosphere overlay */
+.vignette-overlay {
+  background: radial-gradient(circle, transparent 40%, rgba(0, 0, 0, 0.85) 100%);
+}
+
+.crimson-glow {
+  text-shadow: 0 0 20px rgba(220, 38, 38, 0.6);
+}
+
+.ink-border {
+  border-image: linear-gradient(to bottom, #7f1d1d, #27272a, #09090b) 1;
+}
